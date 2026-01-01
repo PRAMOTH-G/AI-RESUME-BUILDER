@@ -1,0 +1,26 @@
+.form-card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h2 {
+  margin-bottom: 15px;
+}
+
+.form-card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}

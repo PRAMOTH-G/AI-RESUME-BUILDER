@@ -1,0 +1,39 @@
+.template {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.template-one h1 {
+  color: #2563eb;
+}
+
+.template-one h3 {
+  margin-top: 15px;
+}
+.template {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* Template 1 */
+.template-one h1 {
+  color: #2563eb;
+}
+
+/* Template 2 */
+.template-two {
+  border-top: 5px solid #111827;
+}
+
+.template-two h1 {
+  text-transform: uppercase;
+}
+
+.template-two ul {
+  padding-left: 20px;
+}
+
